@@ -1,0 +1,27 @@
+import React from "react";
+import "./styles/Contact.css";
+
+const Contact = () => {
+    return ( <section className="contact" id="contact">
+        <div className="contact-overlay">
+            <h2>
+                Contact <span>IronFit Elite</span>
+            </h2>
+            <p>Have questions or want to jion? Let's get in touch!</p>
+            <from className="contact-from">
+                <div className="input-group">
+                    <input type="text" placeholder="Your Name" required />
+                    <input type="email" placeholder="Your Email" required/>
+                </div>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit" className="contact-btn">
+                    Send Message
+                </button>
+            </from>
+        </div>
+    </section>
+    
+    )
+}
+
+export default Contact
